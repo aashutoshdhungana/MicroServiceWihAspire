@@ -1,0 +1,55 @@
+{
+  "Routes": [
+    {
+      "DownstreamPathTemplate": "/api/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5293
+        }
+      ],
+      "UpstreamHttpMethod": [ "Get", "Post", "Put", "Patch", "Delete" ],
+      "UpstreamPathTemplate": "/inventory/api/{everything}",
+      "SwaggerKey": "inventory"
+    },
+    {
+      "DownstreamPathTemplate": "/api/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5276
+        }
+      ],
+      "UpstreamHttpMethod": [ "Get", "Post", "Put", "Patch", "Delete" ],
+      "UpstreamPathTemplate": "/receiving/api/{everything}",
+      "SwaggerKey": "receiving"
+    }
+  ],
+  "SwaggerEndpoints": [
+    {
+      "Key": "inventory",
+      "Config": [
+        {
+          "Name": "Inventory API",
+          "Version": "v1",
+          "Url": "http://localhost:5293/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "receiving",
+      "Config": [
+        {
+          "Name": "Receiving API",
+          "Version": "v1",
+          "Url":  "http://localhost:5276/swagger/v1/swagger.json"
+        }
+      ]
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:7096"
+  }
+}

@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{5A626F00-E37B-4A98-B03E-8F138B87F5FF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WarehouseManagement.AppHost", "WarehouseManagement.AppHost\WarehouseManagement.AppHost.csproj", "{639542DB-3723-44FE-B11A-F0A77F6A3EEB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WarehouseManagement.ServiceDefaults", "WarehouseManagement.ServiceDefaults\WarehouseManagement.ServiceDefaults.csproj", "{A800CF87-D011-4091-9C8E-AE8D47218914}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{34FED158-05D5-452A-99EF-C1DD1E31F1FD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "InventoryService", "InventoryService", "{B45C4882-7D82-4A75-BC02-7256E0921760}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InventoryService.Api", "Services\InventoryService\InventoryService.Api\InventoryService.Api.csproj", "{ABC20DA5-4DD0-44F1-80E2-22DF55C64423}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ReceivingService", "ReceivingService", "{468DC64E-DBA9-46C1-B426-B52B01B0D46A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReceivingService.Api", "Services\ReceivingService\ReceivingService.Api\ReceivingService.Api.csproj", "{5F86DFDA-93FC-405D-A50C-0D38D25EF53A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MessageContracts", "Services\MessageContracts\MessageContracts.csproj", "{3FAAB92C-0256-4395-8CDD-000445E4F3AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A626F00-E37B-4A98-B03E-8F138B87F5FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A626F00-E37B-4A98-B03E-8F138B87F5FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A626F00-E37B-4A98-B03E-8F138B87F5FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A626F00-E37B-4A98-B03E-8F138B87F5FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{639542DB-3723-44FE-B11A-F0A77F6A3EEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{639542DB-3723-44FE-B11A-F0A77F6A3EEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{639542DB-3723-44FE-B11A-F0A77F6A3EEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{639542DB-3723-44FE-B11A-F0A77F6A3EEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A800CF87-D011-4091-9C8E-AE8D47218914}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A800CF87-D011-4091-9C8E-AE8D47218914}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A800CF87-D011-4091-9C8E-AE8D47218914}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A800CF87-D011-4091-9C8E-AE8D47218914}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABC20DA5-4DD0-44F1-80E2-22DF55C64423}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABC20DA5-4DD0-44F1-80E2-22DF55C64423}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABC20DA5-4DD0-44F1-80E2-22DF55C64423}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABC20DA5-4DD0-44F1-80E2-22DF55C64423}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F86DFDA-93FC-405D-A50C-0D38D25EF53A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F86DFDA-93FC-405D-A50C-0D38D25EF53A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F86DFDA-93FC-405D-A50C-0D38D25EF53A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F86DFDA-93FC-405D-A50C-0D38D25EF53A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3FAAB92C-0256-4395-8CDD-000445E4F3AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FAAB92C-0256-4395-8CDD-000445E4F3AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FAAB92C-0256-4395-8CDD-000445E4F3AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FAAB92C-0256-4395-8CDD-000445E4F3AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B45C4882-7D82-4A75-BC02-7256E0921760} = {34FED158-05D5-452A-99EF-C1DD1E31F1FD}
+		{ABC20DA5-4DD0-44F1-80E2-22DF55C64423} = {B45C4882-7D82-4A75-BC02-7256E0921760}
+		{468DC64E-DBA9-46C1-B426-B52B01B0D46A} = {34FED158-05D5-452A-99EF-C1DD1E31F1FD}
+		{5F86DFDA-93FC-405D-A50C-0D38D25EF53A} = {468DC64E-DBA9-46C1-B426-B52B01B0D46A}
+		{3FAAB92C-0256-4395-8CDD-000445E4F3AF} = {34FED158-05D5-452A-99EF-C1DD1E31F1FD}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1437348E-8F2D-4916-B562-98EB3E6CC4B2}
+	EndGlobalSection
+EndGlobal

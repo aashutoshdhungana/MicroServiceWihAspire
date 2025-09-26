@@ -1,0 +1,6 @@
+@ReceivingService.Api_HostAddress = http://localhost:5276
+
+GET {{ReceivingService.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
